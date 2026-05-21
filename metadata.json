@@ -1,0 +1,6 @@
+{
+  "name": "ZenPlan",
+  "description": "A clean, minimalist productivity planner featuring daily tasks, habit streaks, notes, a Pomodoro timer, and a built-in Gemini AI Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
